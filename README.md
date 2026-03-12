@@ -104,10 +104,9 @@ This improves **model interpretability**, which is important in medical imaging 
 ## Project Structure
 
 ```text
-brain-tumor-classification/
+brain-tumor-classification
 │
 ├── Brain_Tumor_Classification.ipynb
-├── brain_tumor_detector_4class.keras
 └── README.md
 ```
 
